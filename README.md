@@ -1,1 +1,1 @@
-Este é o pacote do experimento realizado com as técnicas de tolerância a falhas. As pastas dentro da pasta src contém os dados utilizados e na pasta resultados_ajustes estão os dados do experimento final bem como os testes estatísticos.
+Este é o pacote do experimento realizado com as técnicas de tolerância a falhas. Na pasta resultados_ajustes estão os dados do experimento final bem como os testes estatísticos.
